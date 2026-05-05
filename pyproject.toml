@@ -1,11 +1,27 @@
 [project]
 name = "ddos-detector"
 version = "0.1.0"
-description = "Add your description here"
+description = "A ddos detector app that also displays what has been caught."
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
     "fastapi[standard]>=0.136.1",
     "jinja2>=3.1.6",
     "psutil>=7.2.2",
+]
+
+[tool.ruff]
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
+ignore = []
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.12",
 ]
